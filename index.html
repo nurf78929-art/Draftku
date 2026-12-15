@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Drafku membantu membuat draf dokumen profesional dengan cepat dan mudah.">
+  <title>Drafku — Dokumen rapi, urusan lebih mudah</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r152/three.min.js"></script>
+  <script defer src="js/app.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#beranda" aria-label="Drafku beranda"><span class="brand-mark">D</span><span>Drafku<span class="brand-dot">.</span></span></a>
+    <nav class="main-nav" aria-label="Navigasi utama">
+      <a href="#fitur">Fitur</a><a href="#cara-kerja">Cara Kerja</a><a href="#tentang">Tentang</a>
+    </nav>
+    <a class="button button-small button-dark" href="#generator">Buat Dokumen <span>↗</span></a>
+    <button class="menu-toggle" aria-label="Buka menu" aria-expanded="false">☰</button>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="beranda">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> ASISTEN DOKUMEN DIGITAL</div>
+        <h1>Ide sudah ada.<br><span>Dokumennya?</span><br>Biar Drafku.</h1>
+        <p class="hero-lead">Buat surat, penawaran, dan dokumen penting lainnya tanpa mulai dari halaman kosong. Isi beberapa detail, lalu dapatkan draf yang siap kamu sesuaikan.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#generator">Mulai buat dokumen <span>→</span></a><a class="text-link" href="#cara-kerja">Lihat cara kerja <span>↘</span></a></div>
+        <div class="hero-note"><span class="avatar-stack"><i>✦</i><i>✎</i><i>✓</i></span><span>Lebih praktis untuk kebutuhan sehari-hari</span></div>
+      </div>
+      <div class="hero-art" aria-label="Ilustrasi dokumen Drafku">
+        <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+        <div class="floating-chip chip-top">✦ Format rapi</div>
+        <div class="document-card">
+          <div class="doc-top"><span class="mini-brand">D.</span><span class="doc-label">DRAF DOKUMEN</span></div>
+          <div class="doc-title-line"></div><div class="doc-line wide"></div><div class="doc-line"></div>
+          <div class="doc-space"></div><div class="doc-line wide"></div><div class="doc-line"></div><div class="doc-line short"></div>
+          <div class="doc-sign"><span></span><b></b></div>
+          <div class="doc-stamp">DRAF<br>SIAP</div>
+        </div>
+        <div class="floating-chip chip-bottom"><span>✓</span> Bisa diedit kapan saja</div>
+        <div class="hero-spark">✳</div>
+      </div>
+      <div class="hero-bottom"><span>01 / 03</span><span class="hero-bottom-line"></span><span>MAKE IT CLEAR. MAKE IT DRAF.</span></div>
+    </section>
+
+    <section class="ticker" aria-label="Jenis dokumen"><div>Surat Permohonan <b>✳</b> Rincian Penawaran <b>✳</b> Surat Undangan <b>✳</b> Surat Pemberitahuan <b>✳</b> Dokumen Bisnis <b>✳</b> </div></section>
+
+    <section class="section-wrap generator-section" id="generator">
+      <div class="section-heading">
+        <div><div class="eyebrow">RUANG KERJA DRAF</div><h2>Mulai dari kebutuhanmu.</h2></div>
+        <p>Pilih jenis dokumen, lengkapi informasi penting, dan Drafku akan menyusun draf awal untukmu.</p>
+      </div>
+      <div class="generator-layout">
+        <div class="generator-form panel">
+          <div class="step-heading"><span class="step-number">01</span><div><h3>Pilih jenis dokumen</h3><p>Tentukan draf yang ingin kamu buat.</p></div></div>
+          <div class="template-grid" id="template-options">
+            <button class="template-option active" data-template="permohonan"><span class="template-icon">✉</span><b>Surat Permohonan</b><small>Permintaan resmi kepada pihak lain</small><span class="radio-dot"></span></button>
+            <button class="template-option" data-template="penawaran"><span class="template-icon">▤</span><b>Rincian Penawaran</b><small>Penawaran barang atau jasa</small><span class="radio-dot"></span></button>
+            <button class="template-option" data-template="undangan"><span class="template-icon">◇</span><b>Surat Undangan</b><small>Undangan acara atau pertemuan</small><span class="radio-dot"></span></button>
+            <button class="template-option" data-template="pemberitahuan"><span class="template-icon">▧</span><b>Surat Pemberitahuan</b><small>Informasi resmi kepada penerima</small><span class="radio-dot"></span></button>
+          </div>
+          <div class="form-divider"></div>
+          <div class="step-heading"><span class="step-number">02</span><div><h3>Isi detail dokumen</h3><p>Semakin lengkap detailnya, semakin sesuai drafnya.</p></div></div>
+          <form id="document-form">
+            <div class="field-row"><label class="field"><span>Nama pengirim / instansi</span><input name="sender" placeholder="Contoh: CV Karya Bersama" required></label><label class="field"><span>Tanggal dokumen</span><input name="date" type="date" required></label></div>
+            <div class="field-row"><label class="field"><span>Nama penerima</span><input name="recipient" placeholder="Contoh: Bapak Andi" required></label><label class="field"><span>Jabatan / instansi penerima</span><input name="recipientRole" placeholder="Contoh: Manajer Operasional"></label></div>
+            <label class="field"><span>Perihal / judul</span><input name="subject" placeholder="Contoh: Permohonan Kerja Sama" required></label>
+            <label class="field"><span>Isi atau tujuan dokumen</span><textarea name="details" rows="4" placeholder="Jelaskan maksud, kebutuhan, atau informasi utama yang ingin disampaikan..." required></textarea></label>
+            <div id="extra-fields"></div>
+            <div class="field-row"><label class="field"><span>Nama penandatangan</span><input name="signer" placeholder="Nama lengkap" required></label><label class="field"><span>Jabatan penandatangan</span><input name="signerRole" placeholder="Contoh: Direktur"></label></div>
+            <button class="button button-primary button-full" type="submit">Buat draf dokumen <span>→</span></button>
+            <p class="form-footnote">Draf dibuat di perangkatmu. Periksa dan sesuaikan kembali sebelum digunakan secara resmi.</p>
+          </form>
+        </div>
+        <aside class="preview-panel">
+          <div class="preview-top"><div><span class="live-dot"></span> PRATINJAU DOKUMEN</div><span class="preview-status">DRAF</span></div>
+          <div class="paper-wrap"><article class="paper" id="document-preview"><div class="paper-brand">Drafku.</div><div class="paper-date">Jakarta, 15 Desember 2026</div><h3>SURAT PERMOHONAN</h3><p class="paper-subject">Perihal: Permohonan</p><p>Yth. Bapak/Ibu Penerima<br>di Tempat</p><p>Dengan hormat,</p><p>Isi dokumen yang kamu buat akan muncul di bagian ini. Lengkapi formulir di sebelah kiri untuk melihat pratinjau draf.</p><p>Demikian surat ini kami sampaikan. Atas perhatian dan kerja samanya, kami ucapkan terima kasih.</p><p>Hormat kami,</p><div class="paper-sign"><b>Nama Pengirim</b><span>Jabatan</span></div></article></div>
+          <div class="preview-actions"><button class="button button-outline" id="copy-document" disabled>Salin teks</button><button class="button button-dark" id="download-document" disabled>Unduh .txt <span>↓</span></button></div>
+          <p class="preview-hint">Pratinjau ini adalah draf awal, bukan dokumen hukum atau format resmi yang telah diverifikasi.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="features-section" id="fitur"><div class="section-wrap">
+      <div class="section-heading"><div><div class="eyebrow">KENAPA DRAFKU?</div><h2>Dokumen terasa<br><em>lebih sederhana.</em></h2></div><p>Fokus pada isi dan tujuanmu. Urusan menyusun struktur awal jadi lebih ringan.</p></div>
+      <div class="feature-grid">
+        <article class="feature-card feature-highlight"><span class="feature-number">01 / CEPAT</span><div class="feature-icon">⌁</div><h3>Mulai tanpa halaman kosong</h3><p>Pilih template yang mendekati kebutuhanmu dan isi informasi yang diperlukan.</p><span class="feature-arrow">↗</span></article>
+        <article class="feature-card"><span class="feature-number">02 / MUDAH</span><div class="feature-icon">✎</div><h3>Isi, lihat, sesuaikan</h3><p>Pratinjau berubah mengikuti detail yang kamu masukkan. Hasilnya tetap bisa diedit.</p><span class="feature-arrow">↗</span></article>
+        <article class="feature-card"><span class="feature-number">03 / PRAKTIS</span><div class="feature-icon">⇩</div><h3>Salin atau unduh</h3><p>Simpan draf sebagai teks dan lanjutkan penyuntingan di aplikasi dokumen pilihanmu.</p><span class="feature-arrow">↗</span></article>
+      </div>
+    </div></section>
+
+    <section class="how-section section-wrap" id="cara-kerja"><div class="how-intro"><div class="eyebrow">CARA KERJA</div><h2>Tiga langkah.<br><em>Satu draf jadi.</em></h2><p>Alur yang sederhana agar kamu bisa fokus pada hal yang ingin disampaikan.</p></div>
+      <div class="steps"><div class="how-step"><span>01</span><div><h3>Pilih template</h3><p>Tentukan jenis dokumen sesuai tujuanmu.</p></div><b>↗</b></div><div class="how-step"><span>02</span><div><h3>Lengkapi detail</h3><p>Masukkan pengirim, penerima, dan isi dokumen.</p></div><b>↗</b></div><div class="how-step"><span>03</span><div><h3>Periksa hasilnya</h3><p>Salin atau unduh, lalu lakukan penyesuaian akhir.</p></div><b>↗</b></div></div>
+    </section>
+
+    <section class="quote-section" id="tentang"><div class="section-wrap quote-inner"><div class="quote-mark">“</div><blockquote>Dokumen yang baik dimulai dari pesan yang jelas. <em>Drafku membantu kamu merapikan langkah pertamanya.</em></blockquote><div class="quote-caption"><span class="quote-line"></span> TENTANG DRAFKU</div></div></section>
+    <section class="updates-section section-wrap"><div class="section-heading"><div><div class="eyebrow">CATATAN DRAFKU</div><h2>Tips singkat, ide bermanfaat.</h2></div><p>Catatan seputar komunikasi tertulis dan penyusunan dokumen.</p></div><div class="updates-grid" id="public-updates"></div></section>
+  </main>
+  <footer class="site-footer"><div class="section-wrap footer-main"><div><a class="brand footer-brand" href="#beranda"><span class="brand-mark">D</span><span>Drafku<span class="brand-dot">.</span></span></a><p>Dokumen rapi, urusan lebih mudah.</p></div><div class="footer-links"><div><b>Jelajahi</b><a href="#fitur">Fitur</a><a href="#cara-kerja">Cara Kerja</a><a href="#generator">Buat Dokumen</a></div><div><b>Informasi</b><a href="#tentang">Tentang Drafku</a><a href="admin.html">Admin</a><a href="mailto:halo@drafku.example">Hubungi Kami</a></div></div></div><div class="section-wrap footer-bottom"><span>© 2026 Drafku. Dibuat untuk memudahkan.</span><span>Rapi dalam kata, jelas dalam maksud.</span></div></footer>
+</body>
+</html>
